@@ -1,0 +1,5 @@
+# Rác AppleDouble/Finder do ổ exFAT sinh ra — không được lọt lên repo
+._*
+.DS_Store
+.Spotlight-V100
+.Trashes

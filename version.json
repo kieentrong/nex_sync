@@ -1,0 +1,7 @@
+{
+  "version": "3.9.11",
+  "downloadUrl": "https://raw.githubusercontent.com/kieentrong/nex_sync/main/releases/NEXSync_v3.9.11.dmg",
+  "changelog": "- Universal binary: chạy được cả Mac Intel\n- Sửa lỗi panel Local không đọc được thư mục trên máy khác (thiếu quyền TCC)\n- Tạo thư mục / dán link Drive giờ đúng panel đang bấm\n- Chống crash khi mở file .nex cũ\n- Tự cập nhật trong app: tải, kiểm SHA-256, thay app, khởi động lại",
+  "sha256": "4b813dd69a258b09b693b550e45733d7fe5c9822383010bae28f88f6264877c5",
+  "minimumSystemVersion": "13.0"
+}
