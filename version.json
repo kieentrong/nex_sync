@@ -1,7 +1,7 @@
 {
-  "version": "3.9.12",
-  "downloadUrl": "https://raw.githubusercontent.com/kieentrong/nex_sync/main/releases/NEXSync_v3.9.12.dmg",
-  "changelog": "- Sửa: không bấm vào được Macintosh HD ở panel Local (ổ khởi động là symlink nên bị coi là file)\n- Vào thẳng ổ khởi động là tới được Desktop, Documents, thư mục nhà\n- Chặn lỡ tay upload nguyên ổ khởi động\n- Universal binary: chạy được cả Mac Intel",
-  "sha256": "cd9fe61cbfba196719e621d66a98c1118a7b747be8ea242a958355c8a8cf4354",
+  "version": "3.9.13",
+  "downloadUrl": "https://raw.githubusercontent.com/kieentrong/nex_sync/main/releases/NEXSync_v3.9.13.dmg",
+  "changelog": "- Copy Drive→Drive: báo rõ lý do Google từ chối (không có quyền ghi, chủ file cấm copy, hết dung lượng…) kèm cách xử lý, thay vì chỉ 'HTTP 403'\n- Sửa header resource key cho folder chia sẻ qua link (sai định dạng từ trước)\n- Tạo folder / copy file gửi kèm resource key của folder nguồn và đích",
+  "sha256": "6a201ec09b04ce42a79af1050cefd62bcafcec413e40fe034cb9e84ec5568211",
   "minimumSystemVersion": "13.0"
 }
