@@ -1,7 +1,7 @@
 {
-  "version": "3.9.15",
-  "downloadUrl": "https://raw.githubusercontent.com/kieentrong/nex_sync/main/releases/NEXSync_v3.9.15.dmg",
-  "changelog": "- Giao diện dựng lại theo chuẩn macOS: tự đổi Sáng/Tối và theo màu nhấn của hệ thống\n- Thanh công cụ, danh sách file và Cài đặt dùng thành phần gốc của macOS; kéo được vạch chia panel\n- Chọn nhiều file bằng ⌘/⇧ và di chuyển bằng phím mũi tên\n- Panel Local không còn hiện file ẩn và rác Windows (.Spotlight-V100, $RECYCLE.BIN…)\n- Sửa: bấm vào file ở chế độ danh sách không chọn được\n- Sửa: chọn một thư mục rồi Đồng bộ lại đi theo dõi cả ổ đĩa thay vì đúng thư mục đó\n- Sửa: chọn nhiều file trên Drive rồi Tải về vẫn lấy file đã chọn trước đó\n- Sửa: thêm nút mở thư mục, không còn phụ thuộc double-click",
-  "sha256": "a04dec67e4d05461ab886789b69a31e37c59d2043e890648d0a87e0c3252735e",
+  "version": "3.9.16",
+  "downloadUrl": "https://raw.githubusercontent.com/kieentrong/nex_sync/main/releases/NEXSync_v3.9.16.dmg",
+  "changelog": "- Giao diện mới theo thiết kế Obsidian Bento: hàng thẻ dung lượng, trạng thái và Thao tác nhanh ở trên cùng\n- Màn Thống kê: lưu lượng theo ngày, tốc độ, tỉ lệ hoàn tất, tác vụ gần đây\n- Cài đặt làm lại: số luồng tải song song, xử lý khi trùng tên tệp, giới hạn dung lượng, bỏ qua tệp hệ thống và thư mục ẩn, loại trừ theo tên\n- Hỏi trước khi ghi đè tệp trùng tên khi tải về (Bỏ qua / Giữ cả hai / Ghi đè)\n- Tự mở khi đăng nhập, biểu tượng trên thanh menu, chặn Mac ngủ khi đang truyền, thông báo khi xong hoặc lỗi\n- Không còn đẩy .DS_Store và tệp ._* lên Drive\n- Sửa: Drive nháy 'Thư mục trống' khi mở thư mục\n- Sửa: ổ ngoài (exFAT) hiện 0 bytes trống",
+  "sha256": "8cf3ba3685972588b44ffe9edba7f69aab8cd96048fc8d9294a8290d6606ab4b",
   "minimumSystemVersion": "13.0"
 }
