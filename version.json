@@ -1,7 +1,7 @@
 {
-  "version": "3.9.13",
-  "downloadUrl": "https://raw.githubusercontent.com/kieentrong/nex_sync/main/releases/NEXSync_v3.9.13.dmg",
-  "changelog": "- Copy Drive→Drive: báo rõ lý do Google từ chối (không có quyền ghi, chủ file cấm copy, hết dung lượng…) kèm cách xử lý, thay vì chỉ 'HTTP 403'\n- Sửa header resource key cho folder chia sẻ qua link (sai định dạng từ trước)\n- Tạo folder / copy file gửi kèm resource key của folder nguồn và đích",
-  "sha256": "6a201ec09b04ce42a79af1050cefd62bcafcec413e40fe034cb9e84ec5568211",
+  "version": "3.9.14",
+  "downloadUrl": "https://raw.githubusercontent.com/kieentrong/nex_sync/main/releases/NEXSync_v3.9.14.dmg",
+  "changelog": "- Giao diện mới theo Final Cut Pro, đồng bộ với app Snap Slideshow (nền tối, chọn = viền vàng, chữ gọn)\n- Thêm máy chủ MCP: Claude Code / Claude Desktop / AI agent điều khiển app được (Cài đặt › MCP, mặc định tắt)\n- Sửa: copy một file Drive→Drive bị báo lỗi giả 'Không tìm thấy dữ liệu' dù đã xong\n- Sửa: copy thư mục chia sẻ qua link chết ở thư mục con (resource key ghép sai cặp)\n- Sửa: hai file trùng tên ở hai thư mục con đè nhật ký tiến độ của nhau\n- Sửa: workspace Buổi chụp giật khi buổi có hàng nghìn ảnh",
+  "sha256": "bd35d82afa4e22043fb795211501dbd34c280152a758b817046f4df60db2ebb0",
   "minimumSystemVersion": "13.0"
 }
